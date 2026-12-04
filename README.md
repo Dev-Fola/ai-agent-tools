@@ -1,5 +1,7 @@
 # AI agent with tools: insurance claims Q&A
 
+[![CI](https://github.com/Dev-Fola/ai-agent-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/Dev-Fola/ai-agent-tools/actions/workflows/ci.yml)
+
 A small Python agent that answers questions about insurance claims data by calling three local tools, with every call logged. It runs on Gemini's free tier through the plain REST API (no SDK, no framework) and costs nothing to run.
 
 **Status:** built and tested, not yet in production with paying customers. The claims data is fictional.
